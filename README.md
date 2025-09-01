@@ -15,12 +15,14 @@ A powerful Python tool for extracting password hashes from encrypted PDF files f
 ## Installation
 
 1. Clone the repository:
+
 ```bash
 git clone https://github.com/yourusername/PDF-Hash-Extractor.git
 cd PDF-Hash-Extractor
 ```
 
 2. Install required dependencies:
+
 ```bash
 pip install PyPDF2
 ```
@@ -28,16 +30,19 @@ pip install PyPDF2
 ## Usage
 
 ### Basic Usage
+
 ```bash
 python pdf_hash_extractor.py encrypted.pdf
 ```
 
 ### Save Hash to File
+
 ```bash
 python pdf_hash_extractor.py encrypted.pdf -o hash.txt
 ```
 
 ### Examples
+
 ```bash
 # Extract hash and display on screen
 python pdf_hash_extractor.py "CASHAPP TRANSFER SAUCE 2025.pdf"
@@ -103,6 +108,7 @@ $pdf$1*1*64*8b0207cafd2d6bbf535bade69e0691848984138f6163360a02f902758e2dfe51*0eb
 Once you have the extracted hash, you can use it with password cracking tools:
 
 ### Hashcat
+
 ```bash
 # Dictionary attack
 hashcat -m 10500 -a 0 hash.txt wordlist.txt
@@ -115,13 +121,14 @@ hashcat -m 10500 -a 3 hash.txt ?d?d?d?d?d?d?d?d
 ```
 
 ### John the Ripper
+
 ```bash
 john --wordlist=wordlist.txt hash.txt
 ```
 
 ## File Structure
 
-```
+``` text
 PDF-Hash-Extractor/
 ├── pdf_hash_extractor.py    # Main extraction script
 ├── extract_hash.bat         # Windows batch file for easy execution
@@ -163,6 +170,7 @@ If you encounter any issues or have questions:
 ## Changelog
 
 ### Version 1.0.0
+
 - Initial release
 - Support for PDF 1.1-1.7 encryption
 - Multiple hash format support
