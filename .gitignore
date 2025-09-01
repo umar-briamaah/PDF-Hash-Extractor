@@ -1,0 +1,31 @@
+# Hashcat files (exclude from repository)
+hashcat-7.1.2/
+kernels/
+
+# Hash files (sensitive data)
+hash.txt
+hash_*.txt
+*_hashcat_format.txt
+*_raw.txt
+*_standard.txt
+*_fixed.txt
+
+# Wordlists (may contain sensitive data)
+wordlist*.txt
+targeted_wordlist.txt
+
+# Temporary files
+*.tmp
+*.log
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
